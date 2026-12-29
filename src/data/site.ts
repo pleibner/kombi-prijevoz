@@ -8,7 +8,7 @@ export const site = {
   phoneDisplay: '092 137 2554',
   phoneE164,
   phoneHref: `tel:${phoneE164}`,
-  email: 'kombi-transport@outlook.com',
+  email: 'info@kombi-transport.com',
   // WhatsApp is reachable only through the icon link; the number itself is never rendered.
   whatsappHref: 'https://wa.me/385989156061',
   facebookHref: 'https://www.facebook.com/people/Jeftini-kombi-prijevozi/61583285771211/',
